@@ -16,8 +16,8 @@
    Locate the `discord: token` field and paste the token you copied earlier
 
 1. **Invite the Bot to your Discord Server**  
-   To invite the bot to your server, go to the "OAuth2" section in the Discord Developer Portal
-   Under "OAuth2 URL Generator", select the `bot` and `applications.commands` scopes
+   To invite the bot to your server, go to the "OAuth2" section in the Discord Developer Portal  
+   Under "OAuth2 URL Generator", select the `bot` and `applications.commands` scopes  
    Choose the permissions your bot needs, then copy and paste the generated URL into your browser to invite the bot
 
 1. **Enable Developer Mode in Discord**  
