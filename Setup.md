@@ -5,7 +5,9 @@
 
 1. **Create a Discord Bot**  
    Visit [Discord Developer Portal](https://discord.com/developers/applications) and click on "New Application"  
-   Go to the "Bot" section and click on "Add Bot"
+   Go to the "Bot" section and click on "Add Bot"  
+   Scroll down to the "Privileged Gateway Intents" section  
+   Enable both the `SERVER MEMBERS INTENT` and `MESSAGE CONTENT INTENT`  
 
 1. **Copy the Bot Token**  
    In the "Bot" section, copy the bot's token
